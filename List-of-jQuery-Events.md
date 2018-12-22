@@ -4,4 +4,6 @@ mouseEnter
 mouseLeave
 mouseDown
 click
+toggle
+
 
