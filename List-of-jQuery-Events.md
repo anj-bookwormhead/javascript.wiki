@@ -1,5 +1,3 @@
-fadeOut
-fadeIn
 mouseEnter
 mouseLeave
 mouseDown
